@@ -1,2 +1,3 @@
 echo "hey user"
 
+what your purpose
